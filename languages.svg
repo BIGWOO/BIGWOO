@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1000 328" width="1000" height="328" font-family="Consolas, monospace" fill="#ecf8ff">
+<title>五個公開專案的程式語言位元組占比</title>
+<rect width="1000" height="328" rx="15" fill="#101934"/>
+<text x="26" y="41" font-size="21">Creator IP Studio</text>
+<rect x="308.00" y="27" width="385.45" height="16" fill="#71bdff"/>
+<rect x="693.45" y="27" width="21.88" height="16" fill="#c3a0ff"/>
+<rect x="715.32" y="27" width="15.85" height="16" fill="#62ebc7"/>
+<rect x="731.18" y="27" width="9.75" height="16" fill="#ff9072"/>
+<rect x="740.92" y="27" width="2.08" height="16" fill="#c5ccde"/>
+<text x="973" y="41" font-size="21" text-anchor="end">Python 88.6%</text>
+<text x="26" y="93" font-size="21">MiniMax H3 · ComfyUI</text>
+<rect x="308.00" y="79" width="322.49" height="16" fill="#71bdff"/>
+<rect x="630.49" y="79" width="69.96" height="16" fill="#c3a0ff"/>
+<rect x="700.45" y="79" width="42.55" height="16" fill="#62ebc7"/>
+<text x="973" y="93" font-size="21" text-anchor="end">Python 74.1%</text>
+<text x="26" y="145" font-size="21">SkyRig Builder</text>
+<rect x="308.00" y="131" width="234.16" height="16" fill="#71bdff"/>
+<rect x="542.16" y="131" width="157.54" height="16" fill="#ffe275"/>
+<rect x="699.70" y="131" width="43.30" height="16" fill="#ff9072"/>
+<text x="973" y="145" font-size="21" text-anchor="end">Python 53.8%</text>
+<text x="26" y="197" font-size="21">Linkou Sim</text>
+<rect x="308.00" y="183" width="431.23" height="16" fill="#ff9072"/>
+<rect x="739.23" y="183" width="3.11" height="16" fill="#ffe275"/>
+<rect x="742.33" y="183" width="0.67" height="16" fill="#71bdff"/>
+<text x="973" y="197" font-size="21" text-anchor="end">HTML 99.1%</text>
+<text x="26" y="249" font-size="21">Codex Reviewer</text>
+<rect x="308.00" y="235" width="435.00" height="16" fill="#71bdff"/>
+<text x="973" y="249" font-size="21" text-anchor="end">Python 100.0%</text>
+<rect x="27" y="285" width="14" height="14" fill="#71bdff"/><text x="50" y="299" font-size="18">Python</text>
+<rect x="182" y="285" width="14" height="14" fill="#ff9072"/><text x="205" y="299" font-size="18">HTML</text>
+<rect x="313" y="285" width="14" height="14" fill="#ffe275"/><text x="336" y="299" font-size="18">JavaScript</text>
+<rect x="516" y="285" width="14" height="14" fill="#c3a0ff"/><text x="539" y="299" font-size="18">PowerShell</text>
+<rect x="723" y="285" width="14" height="14" fill="#62ebc7"/><text x="746" y="299" font-size="18">Shell</text>
+<rect x="864" y="285" width="14" height="14" fill="#c5ccde"/><text x="887" y="299" font-size="18">Other</text>
+</svg>
