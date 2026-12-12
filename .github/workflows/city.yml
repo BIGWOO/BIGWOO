@@ -1,0 +1,30 @@
+name: 更新個人首頁
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 18 * * *'  # 台灣時間 02:23
+
+permissions:
+  contents: write
+
+concurrency: profile-city
+
+jobs:
+  draw:
+    if: github.repository == 'BIGWOO/BIGWOO' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 依照公開資料繪圖
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 render.py
+      - name: 只在圖有變動時提交
+        run: |
+          git add -- city.svg languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: 更新貢獻城市與作品語言統計'
+          git push origin HEAD:main
