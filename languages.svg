@@ -24,10 +24,10 @@
 <rect x="742.33" y="183" width="0.67" height="16" fill="#71bdff"/>
 <text x="973" y="197" font-size="21" text-anchor="end">HTML 99.1%</text>
 <text x="26" y="249" font-size="21">Codex Reviewer</text>
-<rect x="308.00" y="235" width="417.28" height="16" fill="#71bdff"/>
-<rect x="725.28" y="235" width="13.21" height="16" fill="#ff9072"/>
-<rect x="738.49" y="235" width="4.51" height="16" fill="#ffe275"/>
-<text x="973" y="249" font-size="21" text-anchor="end">Python 95.9%</text>
+<rect x="308.00" y="235" width="416.18" height="16" fill="#71bdff"/>
+<rect x="724.18" y="235" width="13.73" height="16" fill="#ff9072"/>
+<rect x="737.91" y="235" width="5.09" height="16" fill="#ffe275"/>
+<text x="973" y="249" font-size="21" text-anchor="end">Python 95.7%</text>
 <rect x="27" y="285" width="14" height="14" fill="#71bdff"/><text x="50" y="299" font-size="18">Python</text>
 <rect x="182" y="285" width="14" height="14" fill="#ff9072"/><text x="205" y="299" font-size="18">HTML</text>
 <rect x="313" y="285" width="14" height="14" fill="#ffe275"/><text x="336" y="299" font-size="18">JavaScript</text>
